@@ -83,6 +83,9 @@ function resetGame() {
 
     // Update attempts display
     updateAttemptsDisplay();
+
+    // Focus on input field
+    guessInput.focus();
 }
 
 //listen for the button click event
