@@ -10,10 +10,13 @@
 
 <body>
   <div class="container">
-    <h1>Guess the number (1–100)</h1>
-    <input type="number" id="guess">
+    <h1>Guess the number</h1>
+    <input type="number" id="guess" placeholder="1–100" min="1" max="100">
     <button id="submit">Submit</button>
+
     <p id="message"></p>
+    <p id="attempts">Attempts: 0 / 7</p>
+    <button id="reset">Play Again</button>
   </div>
   <script src="script.js"></script>
 </body>

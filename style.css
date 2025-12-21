@@ -25,6 +25,17 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
+#reset {
+    display: none;
+    background: #4caf50;
+    margin-top: 15px;
+}
+
+#reset:hover {
+    background: #45a049;
+    transform: scale(1.05);
+}
+
 h1 {
     margin-top: 0;
     font-size: 2rem;
